@@ -1,6 +1,6 @@
 # Changelog
 
-**08/08/2015**
+### 08/08/2015
 
 * [[MWEB#1513](http://dev.mconf.org/redmine/issues/1513)] Admins are now always moderators in all web conference rooms they join.
 * [[MWEB#1185](http://dev.mconf.org/redmine/issues/1185)] Use I18n to format dates in the events so dates are formatted according to the language used.
