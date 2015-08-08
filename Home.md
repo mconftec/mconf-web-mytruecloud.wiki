@@ -1,5 +1,7 @@
 # Changelog
 
+(Last revision considered: [1827767](https://github.com/mconftec/mconf-web-mytruecloud/commit/182776781a092732c8d3f84ea5eed84fe32d8432))
+
 ### 08/08/2015
 
 * [[MWEB#1513](http://dev.mconf.org/redmine/issues/1513)] Admins are now always moderators in all web conference rooms they join.
